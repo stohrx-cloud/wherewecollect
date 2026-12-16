@@ -1,1 +1,31 @@
-[]
+[
+ {
+  "id": "q1797448126176",
+  "item": {
+   "id": "news:CBMiwgFBVV95cUxNSnBlWkxWWnNRRzlUQ21ZOUJqSUpyMmFVS3MzVTkxQVpvZnIyWlRXaFBKdEpJcWNRVnctLTlXemF6N3lRWllJcmI5QjFZRGZBRDQwVDJQaVl3ckVRd1lGbEFQQjNQVm1mVFRmRXlWUDd3RzgtSjNWeC1pWUpQTUJIVnVTd1FzT3VlLV9lbThGNU4tbk1EZkxwZ2dKZVVPNVI1MHk3NzBTTTZHYU5xUUM4czMtNFVPNmQwSWduekRfUENOUQ",
+   "artist": "twentythree",
+   "kind": "news",
+   "title": "Twentythree Gives Toronto’s Moody Hip-Hop Sound a Rave-Inspired Makeover on ‘6ix Pop’",
+   "date": "2026-12-12",
+   "found": "2026-12-16",
+   "summary": "",
+   "image": "",
+   "links": [
+    {
+     "label": "That Eric Alper",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSnBlWkxWWnNRRzlUQ21ZOUJqSUpyMmFVS3MzVTkxQVpvZnIyWlRXaFBKdEpJcWNRVnctLTlXemF6N3lRWllJcmI5QjFZRGZBRDQwVDJQaVl3ckVRd1lGbEFQQjNQVm1mVFRmRXlWUDd3RzgtSjNWeC1pWUpQTUJIVnVTd1FzT3VlLV9lbThGNU4tbk1EZkxwZ2dKZVVPNVI1MHk3NzBTTTZHYU5xUUM4czMtNFVPNmQwSWduekRfUENOUQ?oc=5"
+    }
+   ],
+   "with": [],
+   "project": "",
+   "standout": false,
+   "by": "crawl"
+  },
+  "format": "carousel",
+  "note": "",
+  "status": "queued",
+  "requested": "2026-12-16",
+  "slides": [],
+  "caption": ""
+ }
+]
