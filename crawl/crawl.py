@@ -192,7 +192,7 @@ def main():
             name, get(f"https://news.google.com/rss/search?q={q}&hl=en-CA&gl=CA&ceid=CA:en"), today, titles))
         for i in found:
             if i["id"] in have:
-                if "details" in i:  # keep track lists and previews current, e.g. when an album gains tracks
+                if "details" in i and have[i["id"]]["artist"] == name:  # keep track lists and previews current, e.g. when an album gains tracks
                     have[i["id"]]["details"] = i["details"]
                 continue
             have[i["id"]] = i
