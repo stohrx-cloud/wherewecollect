@@ -66,9 +66,25 @@ function status() {
   const when = ran.toLocaleString("en-CA", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
   const errs = s.errors || [];
   el.className = stale ? "warn" : "";
-  el.innerHTML = `Last checked ${esc(when)}${stale ? ". The morning check hasn't run since." : ""}` +
-    (errs.length ? ` <details><summary>${errs.length} source${errs.length > 1 ? "s" : ""} failed</summary><br>${errs.map(esc).join("<br>")}</details>` : "") +
-    (key ? "" : " · Read-only (no key)");
+  el.innerHTML = `Last checked ${esc(when)}${stale ? "<br>The morning check hasn't run since." : ""}` +
+    (errs.length ? `<br><details><summary>${errs.length} source${errs.length > 1 ? "s" : ""} failed</summary><br>${errs.map(esc).join("<br>")}</details>` : "") +
+    (key ? "" : "<br>Read-only until you add your key.");
+}
+
+const short = d => new Date(d + "T12:00").toLocaleDateString("en-CA", { month: "short", day: "numeric" });
+const long = d => new Date(d + "T12:00").toLocaleDateString("en-CA", { weekday: "long", month: "long", day: "numeric" });
+const outlet = i => (i.links || [])[0]?.label || "";
+function meta(i) {
+  const when = (i.date > today() ? "Out " : "") + short(i.date);
+  const who = (i.with || []).length ? "with " + i.with.join(", ") : "";
+  return [i.kind === "news" ? outlet(i) : "", when, i.kind === "news" ? "" : who].filter(Boolean).join(", ");
+}
+function row(i) {
+  const q = queued(i.id);
+  return `<button class="row ${i.standout ? "star" : ""}" data-item="${esc(i.id)}">
+    ${safe(i.image) ? `<img class="thumb" src="${safe(i.image)}" alt="" loading="lazy">` : `<span class="thumb none">${esc((KINDS[i.kind] || "?")[0])}</span>`}
+    <span class="t"><b>${esc(i.title)}</b><small>${esc(meta(i))}</small></span>
+    <span class="k">${q ? `<em>${q.status === "done" ? "Ready" : "Queued"}</em>` : esc(KINDS[i.kind] || i.kind)}</span></button>`;
 }
 
 function timeline() {
@@ -78,18 +94,15 @@ function timeline() {
     .map(([k, l]) => `<button class="chip ${f === k ? "on" : ""}" data-filter="${k}">${l}</button>`).join("");
   const days = {};
   for (const i of list) ((days[i.found] ??= {})[i.artist] ??= []).push(i);
-  const body = Object.keys(days).sort().reverse().map(d => `<h2>${esc(day(d))}</h2>` +
+  const body = Object.keys(days).sort().reverse().map(d => `<section><h2>${esc(day(d))}</h2>` +
     Object.keys(days[d]).sort((a, b) => a.localeCompare(b)).map(a => `<h3>${esc(a)}</h3>` +
-      days[d][a].sort((x, y) => (y.standout - x.standout) || y.date.localeCompare(x.date)).map(i =>
-        `<button class="row ${i.standout ? "star" : ""}" data-item="${esc(i.id)}"><span class="t">${esc(i.title)}</span>` +
-        (queued(i.id) ? `<span class="q">${queued(i.id).status === "done" ? "Ready" : "Queued"}</span>` : "") +
-        `<span class="k">${esc(KINDS[i.kind] || i.kind)}</span></button>`).join("")).join("")).join("");
-  return `<div class="chips">${chips}</div>${body || `<p class="empty">Nothing here yet.</p>`}<button class="btn alt" data-act="tip">Add a tip</button>`;
+      days[d][a].sort((x, y) => (y.standout - x.standout) || y.date.localeCompare(x.date)).map(row).join("")).join("") + `</section>`).join("");
+  return `<div class="chips">${chips}</div>${body || `<p class="empty">Nothing in this view yet.</p>`}<button class="btn alt" data-act="tip">Add a tip</button>`;
 }
 
 function queue() {
   const card = q => `<div class="card"><strong>${esc(q.item.title)}</strong>
-    <p class="dim">${esc(q.item.artist)} · ${q.format === "single" ? "Single post" : "Carousel"} · asked ${esc(day(q.requested))}</p>
+    <p class="dim">${esc(q.item.artist)}, ${q.format === "single" ? "single post" : "carousel"}, asked ${esc(day(q.requested))}</p>
     ${q.note ? `<p>${esc(q.note)}</p>` : ""}
     ${(q.slides || []).length ? `<div class="slides">${q.slides.filter(s => /^out\/[\w./-]+$/.test(s)).map(s => `<a href="${esc(s)}" target="_blank"><img src="${esc(s)}" alt="Slide" loading="lazy"></a>`).join("")}</div>` : ""}
     ${q.caption ? `<pre>${esc(q.caption)}</pre>` : ""}
@@ -105,7 +118,7 @@ function artists() {
   const tracked = new Set(S.artists.artists.map(a => norm(a.name))), gone = new Set(S.artists.dismissed.map(norm));
   const sug = S.suggested.filter(s => !tracked.has(norm(s.name)) && !gone.has(norm(s.name)));
   return (sug.length ? `<h2>Suggested</h2>` + sug.map(s => `<div class="card"><strong>${esc(s.name)}</strong>
-      <p class="dim">${esc(s.reason)}${safe(s.source) ? ` · <a href="${safe(s.source)}" target="_blank" rel="noopener">source</a>` : ""}</p>
+      <p class="dim">${esc(s.reason)}${safe(s.source) ? ` <a href="${safe(s.source)}" target="_blank" rel="noopener">source</a>` : ""}</p>
       <div class="acts"><button class="small go" data-accept="${esc(s.name)}">Add</button><button class="small" data-dismiss="${esc(s.name)}">Dismiss</button></div></div>`).join("") : "") +
     `<h2>Tracking ${S.artists.artists.length}</h2>` +
     [...S.artists.artists].sort((a, b) => a.name.localeCompare(b.name)).map(a =>
@@ -128,20 +141,33 @@ function open(html) { sheet.innerHTML = `<button class="ghost x" data-act="close
 
 function itemSheet(id) {
   const i = all().find(x => x.id === id); if (!i) return;
-  const q = queued(id);
+  const q = queued(id), d = i.details || {}, tracks = d.tracks || [];
+  const facts = [
+    [i.date > today() ? "Out" : i.kind === "news" ? "Published" : "Released", long(i.date)],
+    (i.with || []).length ? ["With", i.with.join(", ")] : null,
+    i.project ? ["Project", i.project] : null,
+    d.genre ? ["Genre", d.genre] : null,
+    i.kind === "news" && outlet(i) ? ["Source", outlet(i)] : null,
+  ].filter(Boolean);
+  const more = all().filter(x => x.artist === i.artist && x.id !== id).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 5);
   open(`${safe(i.image) ? `<img class="cover" src="${safe(i.image)}" alt="">` : ""}
-    <p class="dim">${esc(i.artist)} · ${esc(KINDS[i.kind] || i.kind)} · ${esc(day(i.date))}</p>
+    <p class="who">${esc(i.artist)}</p>
     <h2>${esc(i.title)}</h2>
-    ${i.summary ? `<p style="margin-top:10px">${esc(i.summary)}</p>` : ""}
-    ${(i.with || []).length ? `<p class="dim" style="margin-top:10px">With ${esc(i.with.join(", "))}</p>` : ""}
-    <div class="links">${(i.links || []).filter(l => safe(l.url)).map(l => `<a href="${safe(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("")}</div>
-    ${q ? `<p class="dim" style="margin-top:16px">${q.status === "done" ? "The post is ready in the Queue tab." : "Queued. It's waiting in the Queue tab."}</p>`
+    ${i.summary ? `<p class="sum">${esc(i.summary)}</p>` : ""}
+    <dl>${facts.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
+    ${safe(d.preview) ? `<audio controls preload="none" src="${safe(d.preview)}"></audio>` : ""}
+    ${tracks.length > 1 ? `<h4>${tracks.length} tracks</h4><ol>${tracks.map(t => `<li>${esc(t.name)}${t.with.length ? ` <small>with ${esc(t.with.join(", "))}</small>` : ""}</li>`).join("")}</ol>` : ""}
+    ${d.description ? `<h4>From the video description</h4><p class="desc">${esc(d.description)}</p>` : ""}
+    <div class="links">${(i.links || []).filter(l => safe(l.url)).map(l => `<a href="${safe(l.url)}" target="_blank" rel="noopener">Open in ${esc(l.label)}</a>`).join("")}</div>
+    ${q ? `<p class="note">${q.status === "done" ? "The post is ready in the Queue tab." : "Queued. It's waiting in the Queue tab."}</p>`
         : `<form id="make" data-id="${esc(id)}">
-        <label>Make a post</label>
+        <h4>Make a post</h4>
         <div class="opts"><label><input type="radio" name="format" value="carousel" checked><span>Carousel</span></label>
           <label><input type="radio" name="format" value="single"><span>Single post</span></label></div>
         <label>Note for the post (optional)<textarea name="note" placeholder="Angle, who to tag, what to leave out"></textarea></label>
-        <button class="btn">Add to queue</button></form>`}`);
+        <button class="btn">Add to queue</button></form>`}
+    ${more.length ? `<h4>More from ${esc(i.artist)}</h4>${more.map(row).join("")}` : ""}`);
+  sheet.scrollTop = 0;
 }
 
 function tipSheet() {
@@ -165,8 +191,9 @@ function settings() {
 
 // ---------- events ----------
 document.addEventListener("click", async e => {
-  const t = e.target.closest("button,[data-item]"); if (!t) return;
+  const t = e.target.closest("button,[data-item]"); if (!t || t.disabled) return;
   const d = t.dataset;
+  if (d.accept || d.dismiss) t.disabled = true;
   if (d.tab) { S.tab = d.tab; render(); scrollTo(0, 0); }
   else if (d.filter) { S.filter = d.filter; render(); }
   else if (d.item) itemSheet(d.item);
@@ -176,7 +203,7 @@ document.addEventListener("click", async e => {
   else if (d.act === "forget") { key = ""; localStorage.removeItem("wwc_key"); sheet.close(); render(); toast("Key removed"); }
   else if (d.unqueue) { if (confirm("Remove this from the queue?")) save("queue.json", "queue", q => q.filter(x => x.id !== d.unqueue), "queue: remove", "Removed"); }
   else if (d.copy) { await navigator.clipboard.writeText(S.queue.find(q => q.id === d.copy).caption); toast("Caption copied"); }
-  else if (d.accept) save("artists.json", "artists", a => ({ ...a, artists: [...a.artists, { name: d.accept, apple: "", youtube: "", added: today() }] }), "artists: add", "Added. It's checked from tomorrow morning.");
+  else if (d.accept) save("artists.json", "artists", a => a.artists.some(x => norm(x.name) === norm(d.accept)) ? a : ({ ...a, artists: [...a.artists, { name: d.accept, apple: "", youtube: "", added: today() }] }), "artists: add", "Added. It's checked from tomorrow morning.");
   else if (d.dismiss) save("artists.json", "artists", a => ({ ...a, dismissed: [...a.dismissed, d.dismiss] }), "artists: dismiss");
   else if (d.remove) { if (confirm(`Stop tracking ${d.remove}?`)) save("artists.json", "artists", a => ({ ...a, artists: a.artists.filter(x => x.name !== d.remove) }), "artists: remove", "Removed"); }
 });
@@ -202,7 +229,7 @@ document.addEventListener("submit", async e => {
   } else if (f.id === "add") {
     const name = v.name.trim();
     if (S.artists.artists.some(a => norm(a.name) === norm(name))) toast("Already tracking " + name);
-    else ok = await save("artists.json", "artists", a => ({ ...a, artists: [...a.artists, { name, apple: v.apple.trim(), youtube: v.youtube.trim(), added: today() }] }),
+    else ok = await save("artists.json", "artists", a => a.artists.some(x => norm(x.name) === norm(name)) ? a : ({ ...a, artists: [...a.artists, { name, apple: v.apple.trim(), youtube: v.youtube.trim(), added: today() }] }),
       "artists: add", "Added. It's checked from tomorrow morning.");
   }
   btn.disabled = false;
@@ -213,6 +240,10 @@ async function boot() {
   [S.items, S.suggested, S.status, S.tips, S.queue, S.artists] = await Promise.all([
     load("items.json", []), load("suggested.json", []), load("status.json", {}),
     load("tips.json", [], true), load("queue.json", [], true), load("artists.json", { artists: [], dismissed: [] }, true)]);
+  // Deep links: #tab=queue, #item=<id>
+  const h = new URLSearchParams(location.hash.slice(1));
+  if (h.get("tab") in { timeline, queue, artists }) S.tab = h.get("tab");
   render();
+  if (h.get("item")) itemSheet(h.get("item"));
 }
 boot();
