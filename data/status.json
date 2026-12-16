@@ -1,8 +1,6 @@
 {
- "ran": "2026-12-16T19:26:26+00:00",
- "artists": 15,
- "new": 0,
- "errors": [
-  "Katozai: news: HTTP Error 429: Too Many Requests"
- ]
+ "ran": "2026-12-16T19:33:23+00:00",
+ "artists": 14,
+ "new": 12,
+ "errors": []
 }
