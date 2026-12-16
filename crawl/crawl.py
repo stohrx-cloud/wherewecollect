@@ -72,7 +72,13 @@ def parse_itunes(artist, results, today):
             "date": date, "found": today.isoformat(), "summary": "",
             "image": re.sub(r"/\d+x\d+bb\.", "/600x600bb.", t.get("artworkUrl100") or ""),
             "links": [{"label": "Apple Music", "url": t.get("collectionViewUrl") or t.get("trackViewUrl") or ""}],
-            "with": guests, "project": clean if kind != "single" else "", "standout": False, "by": "crawl"})
+            "with": guests, "project": clean if kind != "single" else "", "standout": False, "by": "crawl",
+            "details": {
+                "genre": t.get("primaryGenreName") or "",
+                "preview": next((x["previewUrl"] for x in tracks if x.get("previewUrl")), ""),
+                "tracks": [{"name": FEAT.sub("", x.get("trackName") or "").strip(),
+                            "with": others([x["artistName"]] + FEAT.findall(x.get("trackName") or ""), me)}
+                           for x in sorted(tracks, key=lambda x: x.get("trackNumber") or 0)]}})
     return items
 
 
@@ -88,7 +94,8 @@ def parse_youtube(artist, xml, today):
             "id": f"yt:{vid}", "artist": artist, "kind": "visual", "title": f"New video: {title}", "date": date,
             "found": today.isoformat(), "summary": "", "image": f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg",
             "links": [{"label": "YouTube", "url": f"https://www.youtube.com/watch?v={vid}"}],
-            "with": guests, "project": "", "standout": False, "by": "crawl"})
+            "with": guests, "project": "", "standout": False, "by": "crawl",
+            "details": {"description": (e.findtext("{http://search.yahoo.com/mrss/}group/{http://search.yahoo.com/mrss/}description") or "").strip()[:600]}})
     return items
 
 
@@ -154,7 +161,7 @@ def main():
     today = dt.date.today()
     artists = load("artists.json", {"artists": [], "dismissed": []})
     items, suggested, resolved = load("items.json", []), load("suggested.json", []), load("resolved.json", {})
-    have = {i["id"] for i in items}
+    have = {i["id"]: i for i in items}
     known = {norm(a["name"]) for a in artists["artists"]} | set(map(norm, artists["dismissed"])) | {norm(s["name"]) for s in suggested}
     new, errors = [], []
 
@@ -185,8 +192,10 @@ def main():
             name, get(f"https://news.google.com/rss/search?q={q}&hl=en-CA&gl=CA&ceid=CA:en"), today, titles))
         for i in found:
             if i["id"] in have:
+                if "details" in i:  # keep track lists and previews current, e.g. when an album gains tracks
+                    have[i["id"]]["details"] = i["details"]
                 continue
-            have.add(i["id"])
+            have[i["id"]] = i
             new.append(i)
             for g in i["with"]:
                 if norm(g) not in known:
@@ -224,6 +233,7 @@ def check():
     assert got["itunes:2"]["kind"] == "collab" and got["itunes:2"]["with"] == ["Lofsky", "Wxvy Jackson"], got["itunes:2"]
     assert got["itunes:2"]["title"] == "Featured on 90 Days by Lofsky"
     assert got["itunes:4"]["title"] == "New album: TAPE (with KILLEMKEY)" and got["itunes:4"]["project"] == "TAPE"
+    assert got["itunes:4"]["details"]["tracks"] == [{"name": "A", "with": []}, {"name": "B", "with": ["KILLEMKEY"]}]
 
     rss = """<rss><channel>
       <item><title>Toronto Rapper Casper TNG Signs Deal - Billboard</title><link>https://n/1</link><guid>g1</guid><pubDate>Mon, 14 Dec 2026 10:00:00 GMT</pubDate></item>

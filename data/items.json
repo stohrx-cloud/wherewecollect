@@ -19,7 +19,19 @@
   ],
   "project": "",
   "standout": false,
-  "by": "crawl"
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/41/05/2f41057b-d56b-43db-70d3-39e93be7ec84/mzaf_2043318447561949650.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "YIPPIE",
+     "with": [
+      "zxc"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "itunes:6844011883",
@@ -41,7 +53,19 @@
   ],
   "project": "",
   "standout": false,
-  "by": "crawl"
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/bc/ac/16bcac78-8011-8e70-4fc5-e2de57163367/mzaf_13869990378285451898.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "2 Tired",
+     "with": [
+      "Neverstray"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "itunes:6835259834",
@@ -61,7 +85,17 @@
   "with": [],
   "project": "",
   "standout": false,
-  "by": "crawl"
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/e9/e6/9ee9e6a1-a4c3-6c37-f017-8e546ce2d171/mzaf_4359996716864322927.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "WEEZY",
+     "with": []
+    }
+   ]
+  }
  },
  {
   "id": "itunes:6845834830",
@@ -83,7 +117,81 @@
   ],
   "project": "PostRiot.Fm",
   "standout": false,
-  "by": "crawl"
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/7a/44/fe7a4420-0671-2f9e-8324-2dc6b52b257d/mzaf_1457966279686773071.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "POCKET",
+     "with": []
+    },
+    {
+     "name": "WAYAPART",
+     "with": []
+    },
+    {
+     "name": "OYE",
+     "with": []
+    },
+    {
+     "name": "INDAKUT",
+     "with": []
+    },
+    {
+     "name": "MONSIEURLUNE",
+     "with": []
+    },
+    {
+     "name": "USHANKA",
+     "with": []
+    },
+    {
+     "name": "NEMO",
+     "with": []
+    },
+    {
+     "name": "PARIS",
+     "with": []
+    },
+    {
+     "name": "HIT",
+     "with": []
+    },
+    {
+     "name": "POSIN",
+     "with": [
+      "Katozai"
+     ]
+    },
+    {
+     "name": "GREENLIGHT",
+     "with": [
+      "K'ristian Kam'ron"
+     ]
+    },
+    {
+     "name": "DIVIN",
+     "with": []
+    },
+    {
+     "name": "AFRAID",
+     "with": []
+    },
+    {
+     "name": "SUNKISSED",
+     "with": []
+    },
+    {
+     "name": "LARM",
+     "with": []
+    },
+    {
+     "name": "GLORY",
+     "with": []
+    }
+   ]
+  }
  },
  {
   "id": "itunes:6846946961",
@@ -103,7 +211,17 @@
   "with": [],
   "project": "",
   "standout": false,
-  "by": "crawl"
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/c3/7e/06c37ede-6393-0eca-a014-2057b5337382/mzaf_12402648754558043213.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "I wonder",
+     "with": []
+    }
+   ]
+  }
  },
  {
   "id": "itunes:6838148427",
@@ -123,7 +241,17 @@
   "with": [],
   "project": "",
   "standout": false,
-  "by": "crawl"
+  "by": "crawl",
+  "details": {
+   "genre": "Trance",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/9c/01/729c014f-051a-8e8b-0527-a28afc4bf796/mzaf_4465904830430829357.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "Manic v2 (rework)",
+     "with": []
+    }
+   ]
+  }
  },
  {
   "id": "itunes:6836967898",
@@ -145,7 +273,19 @@
   ],
   "project": "",
   "standout": false,
-  "by": "crawl"
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/8a/a1/328aa16f-54fe-a806-c968-4097bdfe7e99/mzaf_8030073317650349792.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "styl3r",
+     "with": [
+      "bronclair"
+     ]
+    }
+   ]
+  }
  },
  {
   "id": "itunes:6836280780",
@@ -165,7 +305,17 @@
   "with": [],
   "project": "",
   "standout": false,
-  "by": "crawl"
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/e1/f0/91e1f030-15cc-444c-2023-d495231ab725/mzaf_17062162539589374714.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "Suppose to b us",
+     "with": []
+    }
+   ]
+  }
  },
  {
   "id": "itunes:6835258133",
@@ -185,7 +335,17 @@
   "with": [],
   "project": "",
   "standout": false,
-  "by": "crawl"
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/14/83/1314835b-ead9-4cdf-99a3-64eab29ebcea/mzaf_574269781167293191.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "Hurts more than it should",
+     "with": []
+    }
+   ]
+  }
  },
  {
   "id": "itunes:6846257818",
@@ -205,7 +365,17 @@
   "with": [],
   "project": "",
   "standout": false,
-  "by": "crawl"
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/92/2c/4d922ced-c726-57ba-ab48-0f5d1bcc66c1/mzaf_2321149783935327276.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "Outlandish",
+     "with": []
+    }
+   ]
+  }
  },
  {
   "id": "news:CBMiwgFBVV95cUxNSnBlWkxWWnNRRzlUQ21ZOUJqSUpyMmFVS3MzVTkxQVpvZnIyWlRXaFBKdEpJcWNRVnctLTlXemF6N3lRWllJcmI5QjFZRGZBRDQwVDJQaVl3ckVRd1lGbEFQQjNQVm1mVFRmRXlWUDd3RzgtSjNWeC1pWUpQTUJIVnVTd1FzT3VlLV9lbThGNU4tbk1EZkxwZ2dKZVVPNVI1MHk3NzBTTTZHYU5xUUM4czMtNFVPNmQwSWduekRfUENOUQ",
@@ -245,7 +415,17 @@
   "with": [],
   "project": "",
   "standout": false,
-  "by": "crawl"
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/88/9a/76889a8c-7394-a92a-cdbb-31c65b47a5db/mzaf_4010199406742877978.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "6IXERS",
+     "with": []
+    }
+   ]
+  }
  },
  {
   "id": "itunes:6842816593",
@@ -265,7 +445,17 @@
   "with": [],
   "project": "",
   "standout": false,
-  "by": "crawl"
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/c6/06/40c60608-9937-ca87-ae1d-90e8bc6c3d7d/mzaf_8029026349039355597.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "crush",
+     "with": []
+    }
+   ]
+  }
  },
  {
   "id": "itunes:6835673847",
@@ -285,6 +475,46 @@
   "with": [],
   "project": "",
   "standout": false,
-  "by": "crawl"
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/f1/86/1ef1860a-de7e-7a4b-36b2-94283074c7d4/mzaf_16054371084232903537.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "all bout u",
+     "with": []
+    }
+   ]
+  }
+ },
+ {
+  "id": "itunes:6841295588",
+  "artist": "Moonboi",
+  "kind": "release",
+  "title": "New single: HIT",
+  "date": "2026-12-04",
+  "found": "2026-12-16",
+  "summary": "",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/55/be/9a55be8e-dc42-1606-1ea9-c9ff34f1b7ae/artwork.jpg/600x600bb.jpg",
+  "links": [
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/ca/album/hit/6841295588?i=6841295589&uo=4"
+   }
+  ],
+  "with": [],
+  "project": "",
+  "standout": false,
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/4b/e1/a34be1c8-1714-4604-0868-1155a2e04e3e/mzaf_4412515880620418381.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "HIT",
+     "with": []
+    }
+   ]
+  }
  }
 ]
