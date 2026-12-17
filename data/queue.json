@@ -27,5 +27,36 @@
   "requested": "2026-12-16",
   "slides": [],
   "caption": ""
+ },
+ {
+  "id": "q1797531309311",
+  "item": {
+   "id": "claude:10k-moss-x5-bigbabygucci",
+   "artist": "10k Moss",
+   "kind": "collab",
+   "title": "X5 (with BIGBABYGUCCI)",
+   "date": "2026-12-15",
+   "found": "2026-12-16",
+   "summary": "A 10k Moss song titled X5 with BIGBABYGUCCI, produced by VLONERIZI and SYNTHETIC, was uploaded to YouTube on December 15 by the promo channel Underworld Hitz. It is not listed on Apple Music yet, so treat it as unofficial until 10k Moss releases or posts it.",
+   "image": "https://i.ytimg.com/vi/Xva2ve8RZME/hqdefault.jpg",
+   "links": [
+    {
+     "label": "YouTube",
+     "url": "https://www.youtube.com/watch?v=Xva2ve8RZME"
+    }
+   ],
+   "with": [
+    "BIGBABYGUCCI"
+   ],
+   "project": "",
+   "standout": false,
+   "by": "claude"
+  },
+  "format": "single",
+  "note": "",
+  "status": "queued",
+  "requested": "2026-12-17",
+  "slides": [],
+  "caption": ""
  }
 ]
