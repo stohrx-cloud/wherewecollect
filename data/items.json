@@ -848,5 +848,118 @@
   "details": {
    "description": "#100BandPlan #newmusic #newvideo"
   }
+ },
+ {
+  "id": "itunes:6846708981",
+  "artist": "bronclair",
+  "kind": "release",
+  "title": "New single: Bite my tongue",
+  "date": "2026-12-18",
+  "found": "2026-12-18",
+  "summary": "",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/db/b0/bd/dbb0bd4e-8cc3-1d68-fc18-b6c2e147680c/artwork.jpg/600x600bb.jpg",
+  "links": [
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/ca/album/bite-my-tongue/6846708981?i=6846708982&uo=4"
+   }
+  ],
+  "with": [],
+  "project": "",
+  "standout": false,
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/4d/22/444d2246-b803-0b18-515e-3ee59aa6ae3f/mzaf_1087936312800941153.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "Bite my tongue",
+     "with": []
+    }
+   ]
+  }
+ },
+ {
+  "id": "itunes:6848328022",
+  "artist": "twentythree",
+  "kind": "release",
+  "title": "New single: emotional debt",
+  "date": "2026-12-18",
+  "found": "2026-12-18",
+  "summary": "",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/a6/11/1aa611e0-aa2c-3057-9a23-938e7bad67a1/26UM1IM59122.rgb.jpg/600x600bb.jpg",
+  "links": [
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/ca/album/emotional-debt/6848328022?i=6848328027&uo=4"
+   }
+  ],
+  "with": [],
+  "project": "",
+  "standout": false,
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/36/a6/fd36a628-3bd9-8586-3b52-fff693e1be5c/mzaf_287794902214370717.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "emotional debt",
+     "with": []
+    }
+   ]
+  }
+ },
+ {
+  "id": "yt:xCW_4-YZX_M",
+  "artist": "stopthis",
+  "kind": "visual",
+  "title": "New video: Stopthis - 6ixers",
+  "date": "2026-12-17",
+  "found": "2026-12-18",
+  "summary": "",
+  "image": "https://i.ytimg.com/vi/xCW_4-YZX_M/hqdefault.jpg",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/watch?v=xCW_4-YZX_M"
+   }
+  ],
+  "with": [],
+  "project": "",
+  "standout": false,
+  "by": "crawl",
+  "details": {
+   "description": "@listentotwentythree @ilovemoneyritual @whoakidd"
+  }
+ },
+ {
+  "id": "itunes:6841494924",
+  "artist": "Shehatesjacob",
+  "kind": "release",
+  "title": "New single: takes time",
+  "date": "2026-12-18",
+  "found": "2026-12-18",
+  "summary": "",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/fb/58/8cfb58b9-8936-bda2-a2a0-f8927ad2b38f/artwork.jpg/600x600bb.jpg",
+  "links": [
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/ca/album/takes-time/6841494924?i=6841494925&uo=4"
+   }
+  ],
+  "with": [],
+  "project": "",
+  "standout": false,
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/c4/97/adc49756-1a96-06b7-ab58-8f6346988514/mzaf_8299180932544963378.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "takes time",
+     "with": []
+    }
+   ]
+  }
  }
 ]

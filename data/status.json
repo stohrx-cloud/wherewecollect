@@ -1,6 +1,9 @@
 {
- "ran": "2026-12-17T16:59:51+00:00",
+ "ran": "2026-12-18T16:32:21+00:00",
  "artists": 14,
- "new": 0,
- "errors": []
+ "new": 4,
+ "errors": [
+  "Katozai: news: HTTP Error 429: Too Many Requests",
+  "twentythree: news: HTTP Error 429: Too Many Requests"
+ ]
 }
