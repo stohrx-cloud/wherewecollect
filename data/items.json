@@ -984,5 +984,75 @@
   "details": {
    "description": "Produced by Liv\nShot by dollarsignjay\nEdited by Me\n\nListen Everywhere:\n\nhttps://on.soundcloud.com/QQQh09UBsu4WjPTRZw\nhttps://open.spotify.com/album/4eHSzokaTSjRpjNf1XaqKq?si=oAcHQc2tQv2Hd_hdxB2tuA&utm_source=copy-link\n\n\nhttps://bronclair.online for merch & more\n\n #bronclair #musicvideo"
   }
+ },
+ {
+  "id": "itunes:6851852651",
+  "artist": "bronclair",
+  "kind": "release",
+  "title": "New single: You're lost",
+  "date": "2026-12-25",
+  "found": "2026-12-25",
+  "summary": "",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/0d/c9/9b0dc96e-2b30-b982-acef-8651683475fb/artwork.jpg/600x600bb.jpg",
+  "links": [
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/ca/album/youre-lost/6851852651?i=6851852652&uo=4"
+   }
+  ],
+  "with": [],
+  "project": "",
+  "standout": false,
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/6f/47/bb6f470e-bcec-0c1a-1628-e47803904c7b/mzaf_17836471473720102079.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "You're lost",
+     "with": []
+    }
+   ]
+  }
+ },
+ {
+  "id": "news:CBMiiAFBVV95cUxQSTlsOEFMZGowSFprR3FIRmZkeEM4VlljSkFZU0Z6N05sc2ZvV0VBcHpXTENfU3JXWmUyaXQwem1pRTVvSUxLakxEampjRC16MDhPY2ZqTXpoZ3FCeHJKMXZwUnFtQWpHb1Z5SW01aHRBZmNqRkJoRnNLbW5PUWNFVHUtVFF0YU1j",
+  "artist": "twentythree",
+  "kind": "news",
+  "title": "TWENTYTHREE Drops ‘Lonely World’ Single",
+  "date": "2026-12-25",
+  "found": "2026-12-25",
+  "summary": "",
+  "image": "",
+  "links": [
+   {
+    "label": "The Hype Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSTlsOEFMZGowSFprR3FIRmZkeEM4VlljSkFZU0Z6N05sc2ZvV0VBcHpXTENfU3JXWmUyaXQwem1pRTVvSUxLakxEampjRC16MDhPY2ZqTXpoZ3FCeHJKMXZwUnFtQWpHb1Z5SW01aHRBZmNqRkJoRnNLbW5PUWNFVHUtVFF0YU1j?oc=5"
+   }
+  ],
+  "with": [],
+  "project": "",
+  "standout": false,
+  "by": "crawl"
+ },
+ {
+  "id": "news:CBMicEFVX3lxTFBBdXczTk5iSkNUVm9FMkJVWElHaHR2RDFIQlAtTkZ2d1Y3cjJNWm1MaHRKdlpSQ3hpMTNQX0tsQzR0RURqM3V1MmhFRHhfYU00UzhsYmRTVUxSNFNXU3pZUjF3RlNSbzJ3VlZDSnIwZmY",
+  "artist": "twentythree",
+  "kind": "news",
+  "title": "TWENTYTHREE Toronto rapper",
+  "date": "2026-12-25",
+  "found": "2026-12-25",
+  "summary": "",
+  "image": "",
+  "links": [
+   {
+    "label": "The Hype Magazine",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBdXczTk5iSkNUVm9FMkJVWElHaHR2RDFIQlAtTkZ2d1Y3cjJNWm1MaHRKdlpSQ3hpMTNQX0tsQzR0RURqM3V1MmhFRHhfYU00UzhsYmRTVUxSNFNXU3pZUjF3RlNSbzJ3VlZDSnIwZmY?oc=5"
+   }
+  ],
+  "with": [],
+  "project": "",
+  "standout": false,
+  "by": "crawl"
  }
 ]
