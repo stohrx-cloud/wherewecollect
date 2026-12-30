@@ -1186,5 +1186,58 @@
     }
    ]
   }
+ },
+ {
+  "id": "yt:cyvRwe0fnW8",
+  "artist": "bronclair",
+  "kind": "visual",
+  "title": "New video: bronclair - You're lost (visualizer) ",
+  "date": "2026-12-29",
+  "found": "2026-12-30",
+  "summary": "",
+  "image": "https://i.ytimg.com/vi/cyvRwe0fnW8/hqdefault.jpg",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/watch?v=cyvRwe0fnW8"
+   }
+  ],
+  "with": [],
+  "project": "",
+  "standout": false,
+  "by": "crawl",
+  "details": {
+   "description": "music video soon\nprod 9lives\n\nhttps://bronclair.online"
+  }
+ },
+ {
+  "id": "itunes:6853426233",
+  "artist": "stopthis",
+  "kind": "release",
+  "title": "New single: CARDINAL",
+  "date": "2026-12-30",
+  "found": "2026-12-30",
+  "summary": "",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/17/b6/8517b68e-8fe2-2124-ed42-2e3c3ca56950/21262.jpg/600x600bb.jpg",
+  "links": [
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/ca/album/cardinal/6853426233?i=6853426236&uo=4"
+   }
+  ],
+  "with": [],
+  "project": "",
+  "standout": false,
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/11/ed/7a11ed81-3389-0db7-cd1d-3da54a2c9a49/mzaf_17794402284741672379.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "CARDINAL",
+     "with": []
+    }
+   ]
+  }
  }
 ]
