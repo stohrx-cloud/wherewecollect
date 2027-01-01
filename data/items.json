@@ -1239,5 +1239,65 @@
     }
    ]
   }
+ },
+ {
+  "id": "itunes:6853086610",
+  "artist": "bronclair",
+  "kind": "release",
+  "title": "New single: #takecare",
+  "date": "2027-01-01",
+  "found": "2027-01-01",
+  "summary": "",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/24/7e/9c247eb7-33a3-1a21-7d13-19568e0a5649/artwork.jpg/600x600bb.jpg",
+  "links": [
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/ca/album/takecare/6853086610?i=6853086611&uo=4"
+   }
+  ],
+  "with": [],
+  "project": "",
+  "standout": false,
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/cf/13/a7cf1377-9199-9e62-c5d4-8981cfcb9c2b/mzaf_5686956265528841880.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "#takecare",
+     "with": []
+    }
+   ]
+  }
+ },
+ {
+  "id": "itunes:6854461202",
+  "artist": "Moonboi",
+  "kind": "release",
+  "title": "New single: LUV",
+  "date": "2027-01-01",
+  "found": "2027-01-01",
+  "summary": "",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/93/48/63934828-c882-83bc-65fc-34b02573cace/artwork.jpg/600x600bb.jpg",
+  "links": [
+   {
+    "label": "Apple Music",
+    "url": "https://music.apple.com/ca/album/luv/6854461202?i=6854461204&uo=4"
+   }
+  ],
+  "with": [],
+  "project": "",
+  "standout": false,
+  "by": "crawl",
+  "details": {
+   "genre": "Hip-Hop/Rap",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/98/18/5c9818a8-9753-ef6b-a5bf-83a8f4e6e9af/mzaf_7707641828886064270.plus.aac.p.m4a",
+   "tracks": [
+    {
+     "name": "LUV",
+     "with": []
+    }
+   ]
+  }
  }
 ]
