@@ -1299,5 +1299,28 @@
     }
    ]
   }
+ },
+ {
+  "id": "yt:9B7Ipte8rsE",
+  "artist": "bronclair",
+  "kind": "visual",
+  "title": "New video: bronclair - #takecare ",
+  "date": "2027-01-01",
+  "found": "2027-01-02",
+  "summary": "",
+  "image": "https://i.ytimg.com/vi/9B7Ipte8rsE/hqdefault.jpg",
+  "links": [
+   {
+    "label": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9B7Ipte8rsE"
+   }
+  ],
+  "with": [],
+  "project": "",
+  "standout": false,
+  "by": "crawl",
+  "details": {
+   "description": "2027 is a whole new year\n\nprod rabi\n\nhttps://bronclair.online"
+  }
  }
 ]
